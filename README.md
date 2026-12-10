@@ -1,4 +1,4 @@
-# TaskFlow api
+# TaskFlow API
 
 Api rest desenvolvida em php/laravel para gerenciar projetos e tarefas, similar ao Trello
 
