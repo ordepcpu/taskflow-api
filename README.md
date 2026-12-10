@@ -1,6 +1,6 @@
 # TaskFlow API
 
-Api rest desenvolvida em php/laravel para gerenciar projetos e tarefas, similar ao Trello
+API rest desenvolvida em php/laravel para gerenciar projetos e tarefas, similar ao Trello
 
 
 
@@ -20,7 +20,6 @@ Api rest desenvolvida em php/laravel para gerenciar projetos e tarefas, similar 
 
 ## Decisão Importante do Projeto
 - O diagrama mostra uma coluna category em tasks, mas a tarefa descreve uma tabela pivô que vincula várias categorias, acabei por seguir a tarefa em vez do diagrama
-- 
 Regras de negócio:
 
 - Ao apagar um usuário, seus projetos são apagados (cascade).
