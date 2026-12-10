@@ -2,7 +2,9 @@
 
 Api rest desenvolvida em php/laravel para gerenciar projetos e tarefas, similar ao Trello
 
-## Tecnologias usadas
+
+
+## Tecnologias Usadas
 
 - PHP e Laravel 13 (Eloquent ORM)
 - SQLite (banco padrão, sem necessidade de instalar nada além do PHP)
@@ -16,6 +18,9 @@ Api rest desenvolvida em php/laravel para gerenciar projetos e tarefas, similar 
 - categories: etiquetas reutilizáveis
 - category_task: tabela pivô que liga tarefas e categorias (relação muitos para muitos)
 
+## Decisão Importante do Projeto
+- O diagrama mostra uma coluna category em tasks, mas a tarefa descreve uma tabela pivô que vincula várias categorias, acabei por seguir a tarefa em vez do diagrama
+- 
 Regras de negócio:
 
 - Ao apagar um usuário, seus projetos são apagados (cascade).
