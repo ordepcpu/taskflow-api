@@ -20,8 +20,7 @@ API rest desenvolvida em php/laravel para gerenciar projetos e tarefas, similar 
 
 ## Decisão Importante do Projeto
 - O diagrama mostra uma coluna category em tasks, mas a tarefa descreve uma tabela pivô que vincula várias categorias, acabei por seguir a tarefa em vez do diagrama
-Regras de negócio:
-
+Regras de negócio.
 - Ao apagar um usuário, seus projetos são apagados (cascade).
 - Ao apagar um projeto, suas tarefas são apagadas (cascade).
 - Ao apagar uma tarefa ou categoria, os vínculos na tabela pivô são apagados.
